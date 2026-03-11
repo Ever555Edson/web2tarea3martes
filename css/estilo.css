@@ -1,0 +1,120 @@
+body{
+    background-color: red;
+}
+.padre{
+    background-color: red;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: repeat(7fr);
+    grid-template-areas:"nom nom nom"
+                        "c1 c2 c3"
+                        "c4 c4 c5"
+                        "c4 c4 c6"
+                        "c4 c4 c7"
+                        "c8 c9 mat"
+                        "c8 c10 mat";
+}
+.nom{
+    background-color: yellow;
+    grid-area: nom;
+}
+.c1{
+    background-color: yellow;
+    grid-area: c1;
+}
+.c2{
+    background-color: yellow;
+    grid-area: c2;
+}
+.c3{
+    background-color: yellow;
+    grid-area: c3;
+}
+.c4{
+    background-color: yellow;
+    grid-area: c4;
+    padding: 15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.c5{
+    background-color: yellow;
+    grid-area: c5;
+}
+.c6{
+    background-color: yellow;
+    grid-area: c6;
+}
+.c7{
+    background-color: yellow;
+    grid-area: c7;
+}
+.c8{
+    background-color: yellow;
+    grid-area: c8;
+}
+.c9{
+    background-color: yellow;
+    grid-area: c9;
+}
+.c10{
+    background-color: yellow;
+    grid-area: c10;
+}
+.mat{
+    background-color: yellow;
+    grid-area: mat;
+}
+.oso{
+    position: relative;
+}
+.cabeza{
+    width:60px;
+    height:60px;
+    background: blue;
+    border-radius:50%;
+    position:relative;
+    margin:auto;
+}
+.cuerpo{
+    width:100px;
+    height:100px;
+    background: blue;
+    border-radius:50%;
+    margin:auto;
+}
+.orejaizq{
+    width:25px;
+    height:25px;
+    background:orange;
+    border-radius:50%;
+    position:absolute;
+    top:-10px;
+    left:10px;
+}
+.orejader{
+    width:25px;
+    height:25px;
+    background:orange;
+    border-radius:50%;
+    position:absolute;
+    top:-10px;
+    right:10px;
+}
+.ojo{
+    width:10px;
+    height:10px;
+    background:orange;
+    border-radius:50%;
+    display:inline-block;
+    margin:15px 5px 0px 10px;
+}
+.nariz{
+    width:20px;
+    height:10px;
+    background:orange;
+    border-radius:50%;
+    margin:5px auto;
+}
